@@ -1,0 +1,69 @@
+name: neuratradic_dashboard
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core Python
+  - python=3.10
+  - nodejs>=18.0.0
+  - pip
+  
+  # System dependencies
+  - git
+  - make
+  - cmake
+  - gcc_linux-64  # For Linux
+  - gxx_linux-64  # For Linux
+  - vs2015_runtime  # For Windows
+  
+  # Python packages
+  - pip:
+    # Development tools
+    - black
+    - flake8
+    - isort
+    - mypy
+    - pre-commit
+    - pytest
+    - pytest-cov
+    - python-dotenv
+    
+    # Backend dependencies
+    - fastapi
+    - uvicorn
+    - python-jose[cryptography]
+    - passlib[bcrypt]
+    - python-multipart
+    - sqlalchemy
+    - alembic
+    - asyncpg
+    - redis
+    - aiohttp
+    - websockets
+    - python-socketio
+    - python-engineio
+    
+    # AI/ML (if needed)
+    - torch
+    - torchvision
+    - torchaudio
+    - transformers
+    - numpy
+    - pandas
+    - scikit-learn
+    - matplotlib
+    - seaborn
+    - jupyter
+    - jupyterlab
+    - ipykernel
+    - ipywidgets
+
+# Post-create commands
+# These will run after the environment is created
+# Uncomment and modify as needed
+#
+#   - cmd: npm install -g npm@latest
+#   - cmd: npm install
+#   - cmd: npm run build
+#   - cmd: pre-commit install
